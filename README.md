@@ -13,7 +13,7 @@
 </div>
 
 ## Hi there 👋
-I am a Senior AI Engineer at MULTIPLAI. My work with clients has two parts. The first is finding where AI can add value to a business. I then build agentic workflows for the strongest opportunities. The second starts from the AI and agentic tools a team already uses internally. I turn them into a structured, trustworthy MLOps workflow that the team can keep using.
+I am a Senior AI Engineer at MULTIPLAI. My work with clients has two parts. The first is finding where AI can add value to a business. I then build agentic workflows for the strongest opportunities. The second starts from the AI and agentic tools a team already uses internally. I turn them into a structured, trustworthy MLOps workflow that the team can keep using. Much of the engineering is harness engineering: designing the agentic loops, tools and context an agent works within, with LangGraph, Claude Code, MCP servers, LiteLLM and MLflow.
 
 Trustworthiness is also what my research was about. I did my PhD (magna cum laude) in computer science at Heinrich Heine University Düsseldorf, where I also worked as a postdoctoral researcher. My work covered reinforcement learning post-training, LLM alignment, uncertainty quantification and hallucination reduction. More recently it has moved to knowledge graph grounding and agentic systems for trustworthy AI. Over nearly a decade in academia and industry, I have published at NeurIPS, ACL and EMNLP. I also develop the open-source tooling behind that work.
 
@@ -40,6 +40,12 @@ Trustworthiness is also what my research was about. I did my PhD (magna cum laud
 ![](https://img.shields.io/badge/Framework-PyTorch-informational?style=flat&logo=pytorch&logoColor=white&color=AD86ED)
 ![](https://img.shields.io/badge/Tools-CUDA-informational?style=flat&logo=nvidia&logoColor=white&color=AD86ED)
 ![](https://img.shields.io/badge/Framework-LangGraph-informational?style=flat&logo=langgraph&logoColor=white&color=AD86ED)
+![](https://img.shields.io/badge/Agentic-Harness_Engineering-informational?style=flat&logoColor=white&color=AD86ED)
+![](https://img.shields.io/badge/Agentic-Agentic_Loops-informational?style=flat&logoColor=white&color=AD86ED)
+![](https://img.shields.io/badge/Agentic-Claude_Code-informational?style=flat&logo=claude&logoColor=white&color=AD86ED)
+![](https://img.shields.io/badge/Agentic-MCP_Servers-informational?style=flat&logoColor=white&color=AD86ED)
+![](https://img.shields.io/badge/API-LiteLLM-informational?style=flat&logoColor=white&color=AD86ED)
+![](https://img.shields.io/badge/MLOps-MLflow-informational?style=flat&logo=mlflow&logoColor=white&color=AD86ED)
 ![](<https://img.shields.io/badge/Tools-Hugging_Face_(Transformers,_TRL,_Accelerate)-informational?style=flat&logo=huggingface&logoColor=white&color=AD86ED>)
 ![](https://img.shields.io/badge/API-OpenAI-informational?style=flat&logo=openai&logoColor=white&color=AD86ED)
 ![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=AD86ED)
