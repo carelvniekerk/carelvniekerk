@@ -13,47 +13,65 @@
 </div>
 
 ## Hi there 👋
-I am a Senior AI Engineer at MULTIPLAI. My work with clients has two parts. The first is finding where AI can add value to a business. I then build agentic workflows for the strongest opportunities. The second starts from the AI and agentic tools a team already uses internally. I turn them into a structured, trustworthy MLOps workflow that the team can keep using. Much of the engineering is harness engineering: designing the agentic loops, tools and context an agent works within, with LangGraph, Claude Code, MCP servers, LiteLLM and MLflow.
+I am a Senior AI Engineer at MULTIPLAI. My client work has two parts. The first is finding where AI can add value to a business and then building agentic workflows for the strongest opportunities, such as an agentic system that turns structured retail-execution data into actionable briefings for sales teams. The second starts from the AI and agentic tools a team already uses. I turn them into a structured, trustworthy MLOps workflow that the team can keep using, and I co-led an advisory engagement that defined the ML and agentic AI platform of a retailer. Much of the engineering is harness engineering: designing the agentic loops, tools and context an agent works within, with LangGraph, Claude Code, MCP servers, LiteLLM and MLflow.
 
-Trustworthiness is also what my research was about. I did my PhD (magna cum laude) in computer science at Heinrich Heine University Düsseldorf, where I also worked as a postdoctoral researcher. My work covered reinforcement learning post-training, LLM alignment, uncertainty quantification and hallucination reduction. More recently it has moved to knowledge graph grounding and agentic systems for trustworthy AI. Over nearly a decade in academia and industry, I have published at NeurIPS, ACL and EMNLP. I also develop the open-source tooling behind that work.
+Trustworthiness is also what my research was about. I did my PhD (magna cum laude) in computer science at Heinrich Heine University Düsseldorf, where I also worked as a postdoctoral researcher. My research covered reinforcement learning post-training, LLM alignment, uncertainty quantification and hallucination reduction, and has since moved to knowledge graph grounding and agentic systems for trustworthy AI. I led the development of a multi-agent reinforcement learning framework that improved routing accuracy by over 15 percentage points in a production-level dialogue product. Integrating uncertainty into RL policies raised real-user interaction success by 5 percentage points, and an active learning strategy I designed matched full-dataset performance with only 16% of the expert annotations. Over nearly a decade in academia and industry, I have published at NeurIPS, ACL and EMNLP, and I also develop the open-source tooling behind that work.
 
 ## 🎯 Interests
 
--   Alignment-Oriented Post-Training: reinforcement learning methods for aligning large language models using intrinsic and self-supervised reward signals, reducing reliance on external human preference data.
+-   Alignment-Oriented Post-Training: reinforcement learning methods for aligning large language models using intrinsic and self-supervised reward signals that reduce reliance on external human preference data.
 -   Agentic Harness-Driven Reinforcement Learning: reinforcement learning and multi-agent coordination for long-horizon decision making, with the agentic harness (tools, context and control loop) as part of what the policy learns to use.
--   Knowledge Graphs & Structured Grounding: LLM-driven construction and traversal of knowledge graphs (ontology induction from dialogue and natural-language-to-SPARQL/SQL query generation), extending uncertainty-aware methods to entity linking and schema-grounded reasoning for trustworthy, hallucination-resistant enterprise AI.
+-   Knowledge Graphs & Structured Grounding: LLM-driven construction and traversal of knowledge graphs, through ontology induction from dialogue and natural-language-to-SPARQL/SQL query generation. The work extends uncertainty-aware methods to entity linking and schema-grounded reasoning for trustworthy, hallucination-resistant enterprise AI.
 -   Uncertainty-Aware Reasoning: Bayesian and distributional methods for uncertainty estimation, calibration and robustness, applied to trustworthy and controllable AI systems.
--   Scalable Research Infrastructure: reproducible, configurable and distributed training systems enabling rapid experimentation across HPC and cloud environments.
+-   Scalable Research Infrastructure: reproducible, configurable and distributed training systems that enable rapid experimentation across HPC and cloud environments.
 
 ## 🛠 Tech Stack
 
 <div align="center">
 
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Code-SQL-informational?style=flat&logo=sqlite&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=cplusplus&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Code-Rust-informational?style=flat&logo=rust&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Cloud-Google_Cloud-informational?style=flat&logo=google-cloud&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Cloud-Microsoft_Azure-informational?style=flat&logo=cloud&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Platform-Linux_HPC-informational?style=flat&logo=linux&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Framework-PyTorch-informational?style=flat&logo=pytorch&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Tools-CUDA-informational?style=flat&logo=nvidia&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Framework-LangGraph-informational?style=flat&logo=langgraph&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Agentic-Harness_Engineering-informational?style=flat&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Agentic-Agentic_Loops-informational?style=flat&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Agentic-Claude_Code-informational?style=flat&logo=claude&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Agentic-MCP_Servers-informational?style=flat&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/API-LiteLLM-informational?style=flat&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/MLOps-MLflow-informational?style=flat&logo=mlflow&logoColor=white&color=AD86ED)
-![](<https://img.shields.io/badge/Tools-Hugging_Face_(Transformers,_TRL,_Accelerate)-informational?style=flat&logo=huggingface&logoColor=white&color=AD86ED>)
-![](https://img.shields.io/badge/API-OpenAI-informational?style=flat&logo=openai&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Framework-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Tools-UV-informational?style=flat&logo=uv&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Tools-Ruff-informational?style=flat&logo=ruff&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Tools-Astral_Ty-informational?style=flat&logo=astral&logoColor=white&color=AD86ED)
-![](https://img.shields.io/badge/Shell-Zsh-informational?style=flat&logo=gnu-bash&logoColor=white&color=AD86ED)
+![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=AD86ED)
+![C++](https://img.shields.io/badge/Code-C%2B%2B-informational?style=flat&logo=cplusplus&logoColor=white&color=AD86ED)
+![Rust](https://img.shields.io/badge/Code-Rust-informational?style=flat&logo=rust&logoColor=white&color=AD86ED)
+![JavaScript / TypeScript](https://img.shields.io/badge/Code-JavaScript_%2F_TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=AD86ED)
+![SQL](https://img.shields.io/badge/Code-SQL-informational?style=flat&logo=postgresql&logoColor=white&color=AD86ED)
+![Bash / Zsh](https://img.shields.io/badge/Code-Bash_%2F_Zsh-informational?style=flat&logo=gnubash&logoColor=white&color=AD86ED)
+
+![PyTorch](https://img.shields.io/badge/ML-PyTorch-informational?style=flat&logo=pytorch&logoColor=white&color=AD86ED)
+![Transformers](https://img.shields.io/badge/ML-Transformers-informational?style=flat&logo=huggingface&logoColor=white&color=AD86ED)
+![TRL](https://img.shields.io/badge/ML-TRL-informational?style=flat&logo=huggingface&logoColor=white&color=AD86ED)
+![Accelerate](https://img.shields.io/badge/ML-Accelerate-informational?style=flat&logo=huggingface&logoColor=white&color=AD86ED)
+![Datasets](https://img.shields.io/badge/ML-Datasets-informational?style=flat&logo=huggingface&logoColor=white&color=AD86ED)
+![DeepSpeed](https://img.shields.io/badge/ML-DeepSpeed-informational?style=flat&logoColor=white&color=AD86ED)
+![Distributed Training](https://img.shields.io/badge/ML-Distributed_Training-informational?style=flat&logoColor=white&color=AD86ED)
+
+![Harness Engineering](https://img.shields.io/badge/Agentic-Harness_Engineering-informational?style=flat&logoColor=white&color=AD86ED)
+![Agentic Loops](https://img.shields.io/badge/Agentic-Agentic_Loops-informational?style=flat&logoColor=white&color=AD86ED)
+![LangGraph](https://img.shields.io/badge/Agentic-LangGraph-informational?style=flat&logo=langgraph&logoColor=white&color=AD86ED)
+![Claude Code](https://img.shields.io/badge/Agentic-Claude_Code-informational?style=flat&logo=claude&logoColor=white&color=AD86ED)
+![MCP Servers](https://img.shields.io/badge/Agentic-MCP_Servers-informational?style=flat&logoColor=white&color=AD86ED)
+![LiteLLM](https://img.shields.io/badge/Agentic-LiteLLM-informational?style=flat&logoColor=white&color=AD86ED)
+![DeepEval](https://img.shields.io/badge/Agentic-DeepEval-informational?style=flat&logoColor=white&color=AD86ED)
+![OpenAI API](https://img.shields.io/badge/Agentic-OpenAI_API-informational?style=flat&logo=openai&logoColor=white&color=AD86ED)
+![Vertex AI](https://img.shields.io/badge/Agentic-Vertex_AI-informational?style=flat&logo=googlecloud&logoColor=white&color=AD86ED)
+
+![MLflow](https://img.shields.io/badge/Infra-MLflow-informational?style=flat&logo=mlflow&logoColor=white&color=AD86ED)
+![Docker](https://img.shields.io/badge/Infra-Docker-informational?style=flat&logo=docker&logoColor=white&color=AD86ED)
+![SLURM](https://img.shields.io/badge/Infra-SLURM-informational?style=flat&logoColor=white&color=AD86ED)
+![SkyPilot](https://img.shields.io/badge/Infra-SkyPilot-informational?style=flat&logoColor=white&color=AD86ED)
+![Hydra](https://img.shields.io/badge/Infra-Hydra-informational?style=flat&logoColor=white&color=AD86ED)
+![Google Cloud / Cloud Run](https://img.shields.io/badge/Infra-Google_Cloud_%2F_Cloud_Run-informational?style=flat&logo=googlecloud&logoColor=white&color=AD86ED)
+![Microsoft Azure](https://img.shields.io/badge/Infra-Microsoft_Azure-informational?style=flat&logo=microsoftazure&logoColor=white&color=AD86ED)
+
+![MongoDB](https://img.shields.io/badge/Data-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=AD86ED)
+![Stardog](https://img.shields.io/badge/Data-Stardog-informational?style=flat&logoColor=white&color=AD86ED)
+![RDF & SPARQL](https://img.shields.io/badge/Data-RDF_%26_SPARQL-informational?style=flat&logoColor=white&color=AD86ED)
+
+![FastAPI](https://img.shields.io/badge/Tools-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=AD86ED)
+![Pydantic](https://img.shields.io/badge/Tools-Pydantic-informational?style=flat&logo=pydantic&logoColor=white&color=AD86ED)
+![pytest](https://img.shields.io/badge/Tools-pytest-informational?style=flat&logo=pytest&logoColor=white&color=AD86ED)
+![Ruff](https://img.shields.io/badge/Tools-Ruff-informational?style=flat&logo=ruff&logoColor=white&color=AD86ED)
+![uv](https://img.shields.io/badge/Tools-uv-informational?style=flat&logo=uv&logoColor=white&color=AD86ED)
+![mypy / ty](https://img.shields.io/badge/Tools-mypy_%2F_ty-informational?style=flat&logoColor=white&color=AD86ED)
 
 </div>
 
@@ -73,8 +91,8 @@ Trustworthiness is also what my research was about. I did my PhD (magna cum laud
 
 ## 📂 Notable Projects
 
--   [**HydraXcel**](https://github.com/carelvniekerk/HydraXcel): Configuration-driven deep learning experiment launcher, unifying Hydra, Hugging Face Accelerate and the UV workflow across local, SLURM and SkyPilot backends.
--   [**ConvLab-3**](https://github.com/ConvLab/ConvLab-3): Large-scale dialogue systems toolkit built with Tsinghua University and Microsoft Research, whose unified data format has been adopted in 30+ research papers.
+-   [**HydraXcel**](https://github.com/carelvniekerk/HydraXcel): Configuration-driven deep learning experiment launcher that combines Hydra, Hugging Face Accelerate and the uv workflow across local, SLURM and SkyPilot backends. I am its sole developer and maintainer.
+-   [**ConvLab-3**](https://github.com/ConvLab/ConvLab-3): Large-scale dialogue systems toolkit built with Tsinghua University and Microsoft Research. I am a core developer and designed its unified data format, which has been adopted in 30+ research papers.
 
 ## 🔌 Claude Code Plugins
 
