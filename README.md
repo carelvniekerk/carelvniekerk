@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Website-carelvniekerk.com-AD86ED.svg)](https://carelvniekerk.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carel%20van%20Niekerk-blue.svg)](https://www.linkedin.com/in/carel-van-niekerk-4718678a)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carel%20van%20Niekerk-blue.svg)](https://www.linkedin.com/in/vniekerk-carel)  
 [![X (Twitter)](https://img.shields.io/badge/@carelvanniekerk-information?style=flat&logo=x&logoColor=black&color=white)](https://twitter.com/carelvanniekerk)
 [![ArXiv](https://img.shields.io/badge/ArXiv-information?style=flat&logo=arxiv&logoColor=red&color=white)](https://arxiv.carelvniekerk.com/)
 [![Scholar](https://img.shields.io/badge/Scholar-information?style=flat&logo=google-scholar&color=white)](https://scholar.google.com/citations?view_op=list_works&hl=en&user=Asit7LQAAAAJ)
@@ -15,13 +15,13 @@
 ## Hi there 👋
 I am a Senior AI Engineer at MULTIPLAI. My work with clients has two parts. The first is finding where AI can add value to a business. I then build agentic workflows for the strongest opportunities. The second starts from the AI and agentic tools a team already uses internally. I turn them into a structured, trustworthy MLOps workflow that the team can keep using.
 
-Trustworthiness is also what my research was about. I did my PhD (magna cum laude) in computer science at Heinrich Heine University Düsseldorf, where I also worked as a postdoctoral researcher. My work covered reinforcement learning post-training, LLM alignment, uncertainty quantification and hallucination reduction. More recently it has moved to knowledge graph grounding and agentic systems for trustworthy AI. Over more than ten years in academia and industry, I have published at NeurIPS, ACL and EMNLP. I also wrote the open-source tooling behind that work.
+Trustworthiness is also what my research was about. I did my PhD (magna cum laude) in computer science at Heinrich Heine University Düsseldorf, where I also worked as a postdoctoral researcher. My work covered reinforcement learning post-training, LLM alignment, uncertainty quantification and hallucination reduction. More recently it has moved to knowledge graph grounding and agentic systems for trustworthy AI. Over nearly a decade in academia and industry, I have published at NeurIPS, ACL and EMNLP. I also develop the open-source tooling behind that work.
 
 ## 🎯 Interests
 
 -   Alignment-Oriented Post-Training: reinforcement learning methods for aligning large language models using intrinsic and self-supervised reward signals, reducing reliance on external human preference data.
--   Agentic & Tool-Augmented Systems: reinforcement learning and multi-agent coordination for long-horizon decision making in agentic dialogue and tool-using systems.
--   Knowledge Graphs & Structured Grounding: LLM-driven construction and traversal of knowledge graphs, from ontology induction on dialogue to natural-language-to-SPARQL/SQL query generation, extending uncertainty-aware methods to entity linking and schema-grounded reasoning.
+-   Agentic Harness-Driven Reinforcement Learning: reinforcement learning and multi-agent coordination for long-horizon decision making, with the agentic harness (tools, context and control loop) as part of what the policy learns to use.
+-   Knowledge Graphs & Structured Grounding: LLM-driven construction and traversal of knowledge graphs (ontology induction from dialogue and natural-language-to-SPARQL/SQL query generation), extending uncertainty-aware methods to entity linking and schema-grounded reasoning for trustworthy, hallucination-resistant enterprise AI.
 -   Uncertainty-Aware Reasoning: Bayesian and distributional methods for uncertainty estimation, calibration and robustness, applied to trustworthy and controllable AI systems.
 -   Scalable Research Infrastructure: reproducible, configurable and distributed training systems enabling rapid experimentation across HPC and cloud environments.
 
@@ -68,11 +68,11 @@ Trustworthiness is also what my research was about. I did my PhD (magna cum laud
 ## 📂 Notable Projects
 
 -   [**HydraXcel**](https://github.com/carelvniekerk/HydraXcel): Configuration-driven deep learning experiment launcher, unifying Hydra, Hugging Face Accelerate and the UV workflow across local, SLURM and SkyPilot backends.
--   [**ConvLab 3**](https://github.com/ConvLab/ConvLab-3): Large-scale dialogue systems toolkit built with Tsinghua University and Microsoft Research, whose unified data format has been adopted in 30+ research papers.
+-   [**ConvLab-3**](https://github.com/ConvLab/ConvLab-3): Large-scale dialogue systems toolkit built with Tsinghua University and Microsoft Research, whose unified data format has been adopted in 30+ research papers.
 
 ## 🔌 Claude Code Plugins
 
-Two plugin marketplaces for [Claude Code](https://claude.com/claude-code), 20 plugins between them.
+Two plugin marketplaces for [Claude Code](https://claude.com/claude-code), 23 plugins between them.
 
 <table>
 <tr>
@@ -82,13 +82,13 @@ Two plugin marketplaces for [Claude Code](https://claude.com/claude-code), 20 pl
 
 Workflow, research and code-quality plugins that share one rule: review gates before anything irreversible, and never a bypassed hook.
 
-**15 plugins · 25 skills · 11 agents · 14 hooks**
+**18 plugins · 33 skills · 15 agents · 18 hooks**
 
 ![](https://img.shields.io/badge/git-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/debug-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/config-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/hf-informational?style=flat&color=AD86ED)
-![](https://img.shields.io/badge/langchain-informational?style=flat&color=AD86ED)
+![](https://img.shields.io/badge/langgraph-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/research-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/python--quality-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/nodejs--quality-informational?style=flat&color=AD86ED)
@@ -99,6 +99,9 @@ Workflow, research and code-quality plugins that share one rule: review gates be
 ![](https://img.shields.io/badge/implement-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/dreaming-informational?style=flat&color=AD86ED)
 ![](https://img.shields.io/badge/desktop--dreamer-informational?style=flat&color=AD86ED)
+![](https://img.shields.io/badge/writing-informational?style=flat&color=AD86ED)
+![](https://img.shields.io/badge/tidy-informational?style=flat&color=AD86ED)
+![](https://img.shields.io/badge/atuin-informational?style=flat&color=AD86ED)
 
 ```bash
 claude plugin marketplace add carelvniekerk/agentic-skills
@@ -132,4 +135,4 @@ uv tool install "okf-kb[all] @ git+https://github.com/carelvniekerk/okf-kb"
 </tr>
 </table>
 
-_Last updated: 2026-11-07_
+_Last updated: 2026-12-03_
